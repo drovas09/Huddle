@@ -1,0 +1,75 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+:root{
+    --violet:hsl(257, 40%, 49%);
+    --soft-magenta: hsl(300, 69%, 71%);
+}
+
+
+body {
+    
+background-image: url('/RESOURCES/images/bg-desktop.svg');
+    /* background: var(--violet); */
+    background-color: hsl(257, 40%, 49%);
+}
+.main-div{
+    display: flex;
+    flex-direction: row;
+    /* justify-content: space-between; */
+    align-items: start;   
+    /* padding: 50px; */
+    margin: 80px 50px 20px 50px;
+    gap: 30px;
+    color: white;
+
+
+}
+header img{
+    margin: 20px 50px;
+    width: 15%;
+}
+.text-con {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 20px;
+}
+button{
+    background: white;
+    color: black;
+    border: none;
+    padding: 10px 30px;
+    border-radius: 30px;
+}
+button:hover{
+    background: var(--soft-magenta);
+    color: white;
+    cursor: pointer;
+}
+footer{
+    display: flex;
+    flex-direction: row;
+    /* text-align: center; */
+    color: white;
+    margin-left: 1000px;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+.bi{
+    /* font-size: 25px; */
+    gap: 40px;
+    border: 1px solid white;
+    border-radius: 50px;
+    padding: 5px;
+    width: 10%;
+
+}
+.bi:hover{
+    background: var(--soft-magenta);
+    color: white;
+    cursor: pointer;
+}
